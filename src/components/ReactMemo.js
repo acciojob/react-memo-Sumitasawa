@@ -12,7 +12,7 @@ const SkillList = React.memo(({ skills }) => {
 });
 
 function ReactMemoExample() {
-  const [skills, setSkills] = useState(["HTML", "CSS", "JavaScript", "React"]);
+  const [skills, setSkills] = useState(["HTML", "CSS", "JavaScript", "React","sdadsd"]);
   const [input, setInput] = useState("");
 
   const addSkill = () => {

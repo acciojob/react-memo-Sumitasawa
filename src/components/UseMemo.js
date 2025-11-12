@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 
 function expensiveCalculation(num) {
   console.log("Running expensive calculation...");
-  for (let i = 0; i < 1000000000; i++) {} // heavy loop
+  for (let i = 0; i < 1000000000; i++) {} 
   return num;
 }
 
